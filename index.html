@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Avaliação de CSS - Leticia Antonio Santos</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ============================================================
+         Atividade 3 - Menu de navegação fixo no topo
+         ============================================================ -->
+    <nav class="menu-fixo">
+        <span class="menu-logo">LAS<span>.css</span></span>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#sobre">Sobre</a></li>
+            <li><a href="#projetos">Projetos</a></li>
+            <li><a href="#contato">Contato</a></li>
+        </ul>
+    </nav>
+
+    <!-- ============================================================
+         Atividade 1 - Seletores e Tipografia (cabeçalho da página)
+         ============================================================ -->
+    <header id="home" class="cabecalho">
+        <div class="cabecalho-conteudo">
+            <p class="cabecalho-etiqueta">Avaliação · CSS</p>
+            <h1>Fundamentos de CSS na prática</h1>
+            <p class="cabecalho-texto">Esta página reúne, em um único arquivo, nove atividades sobre os principais recursos do CSS: seletores, tipografia, box model, posicionamento, pseudo-classes, flexbox, grid, transições, animações e layout responsivo. Cada seção abaixo corresponde a uma atividade e o código CSS está separado por comentários.</p>
+            <p><span class="destaque">Leticia Antonio Santos</span></p>
+        </div>
+    </header>
+
+    <!-- ============================================================
+         Resumo (sumário) das atividades
+         ============================================================ -->
+    <section id="sobre" class="resumo">
+        <div class="resumo-topo">
+            <h2 class="resumo-titulo">Sumário</h2>
+            <p>Clique em uma atividade para ir direto até ela.</p>
+        </div>
+        <ol class="resumo-lista">
+            <li><a href="#atividade1"><span>01</span>Seletores e Tipografia</a></li>
+            <li><a href="#atividade2"><span>02</span>Box Model</a></li>
+            <li><a href="#atividade3"><span>03</span>Posicionamento</a></li>
+            <li><a href="#atividade4"><span>04</span>Pseudo-classes e Pseudo-elementos</a></li>
+            <li><a href="#atividade5"><span>05</span>Flexbox</a></li>
+            <li><a href="#atividade6"><span>06</span>CSS Grid</a></li>
+            <li><a href="#atividade7"><span>07</span>Transição e Animação</a></li>
+            <li><a href="#atividade8"><span>08</span>Layout Responsivo</a></li>
+            <li><a href="#atividade9"><span>09</span>Galeria de Imagens</a></li>
+        </ol>
+    </section>
+
+    <main id="projetos">
+
+        <!-- Atividade 1 -->
+        <section id="atividade1" class="atividade">
+            <div class="atividade-numero">01</div>
+            <div class="atividade-corpo">
+                <h2 class="atividade-titulo">Seletores e Tipografia</h2>
+                <p class="atividade-explica">Aplicada no cabeçalho do topo da página: o <code>&lt;h1&gt;</code> está em <code>#6a1b9a</code> com Arial, o parágrafo em <code>#333</code>, 18px e justificado, e o nome usa a classe <span class="destaque">.destaque</span>.</p>
+            </div>
+        </section>
+
+        <!-- Atividade 2 -->
+        <section id="atividade2" class="atividade">
+            <div class="atividade-numero">02</div>
+            <div class="atividade-corpo">
+                <h2 class="atividade-titulo">Box Model</h2>
+                <div class="caixa-destaque">
+                    <p>Esta caixa tem 300px de largura no total, já contando o padding de 20px e a borda de 5px, graças ao box-sizing: border-box.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Atividade 3 -->
+        <section id="atividade3" class="atividade">
+            <div class="atividade-numero">03</div>
+            <div class="atividade-corpo">
+                <h2 class="atividade-titulo">Posicionamento</h2>
+                <p class="atividade-explica">O menu preto no topo usa <code>position: fixed</code>. Abaixo, o elemento relative e o absolute.</p>
+
+                <div class="posicao-original">
+                    <div class="elemento-relative">Fui movido 20px para baixo (position: relative)</div>
+                </div>
+
+                <div class="pai-relative">
+                    <span class="filho-absolute">absolute</span>
+                    <strong>Elemento pai (position: relative)</strong>
+                    <p>A etiqueta roxa é filha direta deste elemento e está posicionada no canto inferior direito dele.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Atividade 4 -->
+        <section id="atividade4" class="atividade">
+            <div class="atividade-numero">04</div>
+            <div class="atividade-corpo">
+                <h2 class="atividade-titulo titulo-emoji">Pseudo-classes e Pseudo-elementos</h2>
+
+                <div class="pseudo-grade">
+                    <div>
+                        <p class="rotulo">Botão (normal, hover e active)</p>
+                        <button class="botao-pseudo">Passe o mouse e clique</button>
+                    </div>
+                    <div>
+                        <p class="rotulo">Input (active e focus)</p>
+                        <input class="input-pseudo" type="text" placeholder="Clique aqui">
+                    </div>
+                </div>
+
+                <p class="rotulo">Lista com :nth-child(even)</p>
+                <ul class="lista-pares">
+                    <li>HTML estrutura o conteúdo</li>
+                    <li>CSS cuida da aparência</li>
+                    <li>JavaScript adiciona interação</li>
+                    <li>Git controla as versões</li>
+                    <li>GitHub Pages publica o site</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Atividade 5 -->
+        <section id="atividade5" class="atividade">
+            <div class="atividade-numero">05</div>
+            <div class="atividade-corpo">
+                <h2 class="atividade-titulo">Flexbox</h2>
+                <div class="flex-container">
+                    <div class="flex-caixa">Caixa 1</div>
+                    <div class="flex-caixa">Caixa 2</div>
+                    <div class="flex-caixa">Caixa 3</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Atividade 6 -->
+        <section id="atividade6" class="atividade">
+            <div class="atividade-numero">06</div>
+            <div class="atividade-corpo">
+                <h2 class="atividade-titulo">CSS Grid</h2>
+                <p class="atividade-explica">1 coluna no celular, 2 no tablet e 3 no computador.</p>
+                <div class="grid-responsivo">
+                    <div class="grid-item">1</div>
+                    <div class="grid-item">2</div>
+                    <div class="grid-item">3</div>
+                    <div class="grid-item">4</div>
+                    <div class="grid-item">5</div>
+                    <div class="grid-item">6</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Atividade 7 -->
+        <section id="atividade7" class="atividade">
+            <div class="atividade-numero">07</div>
+            <div class="atividade-corpo">
+                <h2 class="atividade-titulo">Transição e Animação</h2>
+                <div class="animacao-grade">
+                    <div>
+                        <p class="rotulo">Botão com transição no hover</p>
+                        <button class="botao-transicao">Passe o mouse</button>
+                    </div>
+                    <div>
+                        <p class="rotulo">Elemento pulsando</p>
+                        <div class="pulsar">💜</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Atividade 8 -->
+        <section id="atividade8" class="atividade">
+            <div class="atividade-numero">08</div>
+            <div class="atividade-corpo">
+                <h2 class="atividade-titulo">Layout Responsivo</h2>
+                <div class="layout-areas">
+                    <div class="area-header">Header - Portal do Estudante</div>
+                    <aside class="area-sidebar">
+                        <strong>Sidebar</strong>
+                        <p>Início<br>Disciplinas<br>Notas<br>Calendário</p>
+                    </aside>
+                    <div class="area-main">
+                        <strong>Main</strong>
+                        <p>Bem-vinda ao portal! Aqui ficam os avisos da semana, as próximas entregas e os materiais das aulas. No computador, a sidebar tem 200px à esquerda e o main ocupa o resto. No celular, tudo fica em uma coluna.</p>
+                    </div>
+                    <div class="area-footer">Footer - Portal do Estudante 2026</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Atividade 9 -->
+        <section id="atividade9" class="atividade">
+            <div class="atividade-numero">09</div>
+            <div class="atividade-corpo">
+                <h2 class="atividade-titulo">Galeria de Imagens</h2>
+                <div class="galeria">
+                    <div class="galeria-item"><span>🌅</span>Imagem 1</div>
+                    <div class="galeria-item"><span>🏔️</span>Imagem 2</div>
+                    <div class="galeria-item"><span>🌊</span>Imagem 3</div>
+                    <div class="galeria-item"><span>🌵</span>Imagem 4</div>
+                    <div class="galeria-item"><span>🌸</span>Imagem 5</div>
+                    <div class="galeria-item"><span>🍂</span>Imagem 6</div>
+                    <div class="galeria-item"><span>🌙</span>Imagem 7</div>
+                    <div class="galeria-item"><span>⛵</span>Imagem 8</div>
+                    <div class="galeria-item"><span>🏝️</span>Imagem 9</div>
+                    <div class="galeria-item"><span>🌋</span>Imagem 10</div>
+                    <div class="galeria-item"><span>❄️</span>Imagem 11</div>
+                    <div class="galeria-item"><span>🌻</span>Imagem 12</div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer id="contato" class="rodape">
+        <p>Leticia Antonio Santos · Engenharia de Produção · UniBTA</p>
+        <p>&copy; 2026</p>
+    </footer>
+
+</body>
+</html>
